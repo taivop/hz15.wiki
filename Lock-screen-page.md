@@ -1,0 +1,1 @@
+Upon unlock button press, take automatic photos/videos of what you're doing (or offer convenient one-button option to do this).
