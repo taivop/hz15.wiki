@@ -11,6 +11,6 @@ Example: http://taivoapp.mybluemix.net/?row_limit=1
 
 Return list of measurements from the specified room.
 
-Arguments: _room_: room name.
+Arguments: _rooms_: comma-separated list of room names.
 
 Example: http://taivoapp.mybluemix.net/room/?room=ants2
