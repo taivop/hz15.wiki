@@ -1,9 +1,9 @@
 # /
 
-Return JSON array of recent _row_limit_ data points.
+Return JSON array of recent _n_ data points.
 
 Arguments:
-* _row_limit_: number of rows to return.
+* _n_: number of rows to return.
 
 Example: http://taivoapp.mybluemix.net/?row_limit=1
 
