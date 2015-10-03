@@ -1,4 +1,4 @@
-# /
+# /recent
 
 Return JSON array of recent _n_ data points.
 
