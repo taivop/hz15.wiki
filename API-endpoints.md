@@ -7,9 +7,7 @@ Arguments:
 
 Example: http://taivoapp.mybluemix.net/?row_limit=1
 
-# /floor
-
-# /room
+# /rooms
 
 Return list of measurements from the specified room.
 
