@@ -5,7 +5,7 @@ Return JSON array of recent _n_ data points.
 Arguments:
 * _n_: number of rows to return.
 
-Example: http://taivoapp.mybluemix.net/?n=1
+Example: http://taivoapp.mybluemix.net/recent/?n=1
 
 # /room
 
